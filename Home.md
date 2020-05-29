@@ -1,17 +1,37 @@
 Welcome to the MyApplication wiki!
 
-\n Glossary of Terms
+Glossary of Terms
 
 
-\n Manager
+Manager
+
+
 Investor
+
+
 Session
+
+
 Round
+
+
 Trade
+
+
 Share
+
+
 Cash
+
+
 Value
+
+
 Performance
+
+
 Audit
+
+
 Dividend
 
