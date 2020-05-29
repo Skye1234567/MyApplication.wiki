@@ -1,9 +1,9 @@
 Welcome to the MyApplication wiki!
 
-Glossary of Terms
+\n Glossary of Terms
 
 
-Manager
+\n Manager
 Investor
 Session
 Round
