@@ -1,1 +1,1 @@
-Welcome to the MyApplication wiki!
+The purpose of this app was to allow for continuous trading between participants in a study, attempting to garner information about the importance of auditor opinions to investor decision-making. The app was designed in android studio and uses an asynchronous online database to process and record results.
